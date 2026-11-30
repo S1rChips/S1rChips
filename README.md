@@ -30,7 +30,7 @@
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=S1rChips&theme=tokyonight&title=SpigotAPI&no-frame=true&margin-w=15&row=1" alt="Trophies" style="transform: translateY(-2px);" />
 </p>
-<h3 align="center">🏗️ SpigotAPI Developer @ MineHeaven</h3>
+<h3 align="center">🏗️ Trial Developer @ TrexMine</h3>
 
 ---
 
